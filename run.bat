@@ -1,0 +1,2 @@
+C:\Users\tbilb\Desktop\arkanoid\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r2\mingw64\bin\g++ -c main.cpp -I"C:\Users\tbilb\Desktop\arkanoid\SFML-3.1.0-windows-gcc-14.2.0-mingw-64-bit\SFML-3.1.0\include"
+C:\Users\tbilb\Desktop\arkanoid\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r2\mingw64\bin\g++ main.o -o sfml-app -L"C:\Users\tbilb\Desktop\arkanoid\SFML-3.1.0-windows-gcc-14.2.0-mingw-64-bit\SFML-3.1.0\lib" -lsfml-graphics -lsfml-window -lsfml-system
